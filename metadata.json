@@ -1,0 +1,6 @@
+{
+  "name": "Blue Horizon Travels",
+  "description": "Premium national and international travel packages from India. Luxury tours, corporate retreats, and bespoke holidays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
